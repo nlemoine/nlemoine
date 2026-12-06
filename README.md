@@ -11,20 +11,20 @@ I joined the awesome [Timber](https://github.com/timber/timber) team as a mainta
 ### 🏢 Projects
 
 #### WordPress
-- [wp-cli-move](https://github.com/nlemoine/wp-cli-move) ([v0.2.0](https://github.com/nlemoine/wp-cli-move/releases/tag/0.2.0) - 2 days ago · [📦 2K downloads](https://packagist.org/packages/n5s/wp-cli-move/stats)) — Sync your WordPress content (database and uploads) between stages using the power of WP-CLI aliases.
 - [acf-country](https://github.com/nlemoine/acf-country) ([v3.1.0](https://github.com/nlemoine/acf-country/releases/tag/v3.1.0) - 2 months ago · [📦 103.2K downloads](https://packagist.org/packages/hellonico/acf-country/stats)) — ACF Country field - Display a select field of all countries, in any language.
-- [wp-symfony-local-server](https://github.com/nlemoine/wp-symfony-local-server) ([v2.1.0](https://github.com/nlemoine/wp-symfony-local-server/releases/tag/v2.1.0) - 2 days ago · [📦 2.1K downloads](https://packagist.org/packages/n5s/wp-symfony-local-server/stats)) — A set of hooks to fix running WordPress on Symfony Local Server with local domain names
+- [wp-cli-move](https://github.com/nlemoine/wp-cli-move) ([v0.2.0](https://github.com/nlemoine/wp-cli-move/releases/tag/0.2.0) - 3 days ago · [📦 2K downloads](https://packagist.org/packages/n5s/wp-cli-move/stats)) — Sync your WordPress content (database and uploads) between stages using the power of WP-CLI aliases.
+- [wp-symfony-local-server](https://github.com/nlemoine/wp-symfony-local-server) ([v2.1.0](https://github.com/nlemoine/wp-symfony-local-server/releases/tag/v2.1.0) - 3 days ago · [📦 2.1K downloads](https://packagist.org/packages/n5s/wp-symfony-local-server/stats)) — A set of hooks to fix running WordPress on Symfony Local Server with local domain names
 - [block-converter](https://github.com/nlemoine/block-converter) ([v0.1.2](https://github.com/nlemoine/block-converter/releases/tag/0.1.2) - 1 week ago · [📦 58 downloads](https://packagist.org/packages/n5s/block-converter/stats)) — Convert legacy or arbitrary HTML content into WordPress Gutenberg blocks.
 - [acf-color-palette](https://github.com/nlemoine/acf-color-palette) ([v1.0.0](https://github.com/nlemoine/acf-color-palette/releases/tag/1.0.0) - 1 month ago · [📦 43 downloads](https://packagist.org/packages/n5s/acf-color-palette/stats)) — Color palette field for ACF: pick a color from the theme.json palettes, the way the block editor does. Stores the slug, so the value follows the theme.
 - [wp-cli-fixtures](https://github.com/nlemoine/wp-cli-fixtures) ([v0.5.0](https://github.com/nlemoine/wp-cli-fixtures/releases/tag/0.5.0) - 2 years ago · [📦 14.7K downloads](https://packagist.org/packages/hellonico/wp-cli-fixtures/stats)) — Easily generate custom fake data for WordPress using YAML and WP-CLI
 - [wp-hook-kit](https://github.com/nlemoine/wp-hook-kit) ([v1.0.0](https://github.com/nlemoine/wp-hook-kit/releases/tag/1.0.0) - 11 months ago · [📦 18.3K downloads](https://packagist.org/packages/n5s/wp-hook-kit/stats)) — A lightweight WordPress hook helper library. Register hooks before WordPress loads, run callbacks only once, and more.
 - [page-for-custom-post-type](https://github.com/nlemoine/page-for-custom-post-type) ([v1.1.0](https://github.com/nlemoine/page-for-custom-post-type/releases/tag/1.1.0) - 6 months ago · [📦 2.4K downloads](https://packagist.org/packages/n5s/page-for-custom-post-type/stats)) — WordPress plugin to set a page for any custom post type archive — just like the native "page for posts" setting.
 #### Timber
-- [wp-i18n-twig](https://github.com/timber/wp-i18n-twig) ([v2.0.0](https://github.com/timber/wp-i18n-twig/releases/tag/v2.0.0) - 3 days ago · [📦 81K downloads](https://packagist.org/packages/timber/wp-i18n-twig/stats)) — WordPress translations extraction for Twig files with WP-CLI
-- [timber](https://github.com/timber/timber) ([v2.5.2](https://github.com/timber/timber/releases/tag/v2.5.2) - 1 week ago · [📦 4.2M downloads](https://packagist.org/packages/timber/timber/stats)) — Create WordPress themes with beautiful OOP code and the Twig Template Engine
+- [rings](https://github.com/timber/rings) ([1.0.0](https://github.com/timber/rings/releases/tag/1.0.0) - 3 weeks ago · [📦 3 downloads](https://packagist.org/packages/timber/rings/stats)) — Query Monitor panel for Timber: profile your Twig templates and find the template behind any element of the page.
+- [wp-i18n-twig](https://github.com/timber/wp-i18n-twig) ([v2.0.0](https://github.com/timber/wp-i18n-twig/releases/tag/v2.0.0) - 4 days ago · [📦 81K downloads](https://packagist.org/packages/timber/wp-i18n-twig/stats)) — WordPress translations extraction for Twig files with WP-CLI
+- [timber](https://github.com/timber/timber) ([v2.5.2](https://github.com/timber/timber/releases/tag/v2.5.2) - 2 weeks ago · [📦 4.2M downloads](https://packagist.org/packages/timber/timber/stats)) — Create WordPress themes with beautiful OOP code and the Twig Template Engine
 - [timber-weblink-extension](https://github.com/nlemoine/timber-weblink-extension) ([2.0.0](https://github.com/nlemoine/timber-weblink-extension/releases/tag/2.0.0) - 1 month ago · [📦 27 downloads](https://packagist.org/packages/n5s/timber-weblink-extension/stats)) — Symfony WebLink for Timber: preload(), preconnect() and other Twig functions that send resource hints in a Link HTTP header.
 - [timber-dump-extension](https://github.com/nlemoine/timber-dump-extension) ([v3.0.0](https://github.com/nlemoine/timber-dump-extension/releases/tag/v3.0.0) - 8 months ago · [📦 250.4K downloads](https://packagist.org/packages/hellonico/timber-dump-extension/stats)) — Symfony VarDumper for Timber — adds a nicer {{ dump() }} to your WordPress Twig templates.
-- [rings](https://github.com/timber/rings) ([1.0.0](https://github.com/timber/rings/releases/tag/1.0.0) - 3 weeks ago · [📦 3 downloads](https://packagist.org/packages/timber/rings/stats)) — Query Monitor panel for Timber: profile your Twig templates and find the template behind any element of the page.
 #### PHP
 - [http-cli](https://github.com/nlemoine/http-cli) ([1.2.0](https://github.com/nlemoine/http-cli/releases/tag/1.2.0) - 1 week ago · [📦 20.2K downloads](https://packagist.org/packages/n5s/http-cli/stats)) — Serverless HTTP client - make requests to PHP scripts on the command line
 - [rangelog](https://github.com/nlemoine/rangelog) ([v1.1.1](https://github.com/nlemoine/rangelog/releases/tag/1.1.1) - 6 months ago · [📦 243 downloads](https://packagist.org/packages/n5s/rangelog/stats)) — Rangelog — resolve and parse changelog notes for any package across GitHub, WordPress.org, GitLab, and in-repo sources, over a `(from, to)` version range.
@@ -42,11 +42,11 @@ I joined the awesome [Timber](https://github.com/timber/timber) team as a mainta
 
 ### 🔨 My recent pull requests
 
-- [ci: use the shared workflows from nlemoine/.github](https://github.com/nlemoine/wp-symfony-local-server/pull/13) on [nlemoine/wp-symfony-local-server](https://github.com/nlemoine/wp-symfony-local-server) — 2 days ago
-- [fix: redirect /wp-admin/ to index.php again](https://github.com/nlemoine/wp-symfony-local-server/pull/12) on [nlemoine/wp-symfony-local-server](https://github.com/nlemoine/wp-symfony-local-server) — 2 days ago
-- [feat: add router for subdirectory multisite](https://github.com/nlemoine/wp-symfony-local-server/pull/11) on [nlemoine/wp-symfony-local-server](https://github.com/nlemoine/wp-symfony-local-server) — 2 days ago
-- [docs: add README badges](https://github.com/nlemoine/wp-cli-move/pull/15) on [nlemoine/wp-cli-move](https://github.com/nlemoine/wp-cli-move) — 3 days ago
-- [feat: support WP-CLI 3](https://github.com/nlemoine/wp-cli-move/pull/14) on [nlemoine/wp-cli-move](https://github.com/nlemoine/wp-cli-move) — 3 days ago
+- [ci: use the shared workflows from nlemoine/.github](https://github.com/nlemoine/wp-symfony-local-server/pull/13) on [nlemoine/wp-symfony-local-server](https://github.com/nlemoine/wp-symfony-local-server) — 3 days ago
+- [fix: redirect /wp-admin/ to index.php again](https://github.com/nlemoine/wp-symfony-local-server/pull/12) on [nlemoine/wp-symfony-local-server](https://github.com/nlemoine/wp-symfony-local-server) — 3 days ago
+- [feat: add router for subdirectory multisite](https://github.com/nlemoine/wp-symfony-local-server/pull/11) on [nlemoine/wp-symfony-local-server](https://github.com/nlemoine/wp-symfony-local-server) — 3 days ago
+- [docs: add README badges](https://github.com/nlemoine/wp-cli-move/pull/15) on [nlemoine/wp-cli-move](https://github.com/nlemoine/wp-cli-move) — 4 days ago
+- [feat: support WP-CLI 3](https://github.com/nlemoine/wp-cli-move/pull/14) on [nlemoine/wp-cli-move](https://github.com/nlemoine/wp-cli-move) — 4 days ago
 - [fix: implement the session ID interfaces for PHP 8.6](https://github.com/nlemoine/http-cli/pull/18) on [nlemoine/http-cli](https://github.com/nlemoine/http-cli) — 1 week ago
 - [ci: run QA through the shared php-qa workflow](https://github.com/nlemoine/block-converter/pull/5) on [nlemoine/block-converter](https://github.com/nlemoine/block-converter) — 1 week ago
 - [feat: add extra test legs, Infection diff mode and composer normalize](https://github.com/nlemoine/.github/pull/7) on [nlemoine/.github](https://github.com/nlemoine/.github) — 1 week ago
@@ -59,8 +59,8 @@ I joined the awesome [Timber](https://github.com/timber/timber) team as a mainta
 - [test: kill the obvious surviving mutants](https://github.com/nlemoine/http-cli/pull/15) on [nlemoine/http-cli](https://github.com/nlemoine/http-cli) — 1 week ago
 
 ### 🤝 Recent contributions
-- [timber/wp-i18n-twig](https://github.com/timber/wp-i18n-twig) — [18 commits](https://github.com/timber/wp-i18n-twig/commits?author=nlemoine) — 4 days ago
-- [timber/timber](https://github.com/timber/timber) — [84 commits](https://github.com/timber/timber/commits?author=nlemoine) — 1 week ago
+- [timber/wp-i18n-twig](https://github.com/timber/wp-i18n-twig) — [18 commits](https://github.com/timber/wp-i18n-twig/commits?author=nlemoine) — 5 days ago
+- [timber/timber](https://github.com/timber/timber) — [84 commits](https://github.com/timber/timber/commits?author=nlemoine) — 2 weeks ago
 - [Intervention/image](https://github.com/Intervention/image) — [12 commits](https://github.com/Intervention/image/commits?author=nlemoine) — 2 weeks ago
 - [roots/acorn](https://github.com/roots/acorn) — [1 commit](https://github.com/roots/acorn/commits?author=nlemoine) — 2 weeks ago
 - [timber/awesome-timber](https://github.com/timber/awesome-timber) — [4 commits](https://github.com/timber/awesome-timber/commits?author=nlemoine) — 3 weeks ago
@@ -71,7 +71,7 @@ I joined the awesome [Timber](https://github.com/timber/timber) team as a mainta
 - [Intervention/image-driver-vips](https://github.com/Intervention/image-driver-vips) — [34 commits](https://github.com/Intervention/image-driver-vips/commits?author=nlemoine) — 2 months ago
 - [johnbillion/query-monitor](https://github.com/johnbillion/query-monitor) — [1 commit](https://github.com/johnbillion/query-monitor/commits?author=nlemoine) — 2 months ago
 - [EasyCorp/EasyAdminBundle](https://github.com/EasyCorp/EasyAdminBundle) — [3 commits](https://github.com/EasyCorp/EasyAdminBundle/commits?author=nlemoine) — 4 months ago
-- [MilliPress/MilliCache](https://github.com/MilliPress/MilliCache) — [2 commits](https://github.com/MilliPress/MilliCache/commits?author=nlemoine) — 5 months ago
+- [MilliPress/MilliCache](https://github.com/MilliPress/MilliCache) — [2 commits](https://github.com/MilliPress/MilliCache/commits?author=nlemoine) — 6 months ago
 - [alleyinteractive/mantle-framework](https://github.com/alleyinteractive/mantle-framework) — [2 commits](https://github.com/alleyinteractive/mantle-framework/commits?author=nlemoine) — 6 months ago
 - [php-imagine/Imagine](https://github.com/php-imagine/Imagine) — [4 commits](https://github.com/php-imagine/Imagine/commits?author=nlemoine) — 6 months ago
 - [mindkomm/timmy](https://github.com/mindkomm/timmy) — [1 commit](https://github.com/mindkomm/timmy/commits?author=nlemoine) — 7 months ago
@@ -81,25 +81,25 @@ I joined the awesome [Timber](https://github.com/timber/timber) team as a mainta
 
 ### 🤩 Notable contributions
 
-- [symfony/symfony](https://github.com/symfony/symfony) — ⭐ 31537 · [1 commit](https://github.com/symfony/symfony/commits?author=nlemoine)
+- [symfony/symfony](https://github.com/symfony/symfony) — ⭐ 31534 · [1 commit](https://github.com/symfony/symfony/commits?author=nlemoine)
 - [unocss/unocss](https://github.com/unocss/unocss) — ⭐ 18999 · [1 commit](https://github.com/unocss/unocss/commits?author=nlemoine)
-- [rjsf-team/react-jsonschema-form](https://github.com/rjsf-team/react-jsonschema-form) — ⭐ 15950 · [3 commits](https://github.com/rjsf-team/react-jsonschema-form/commits?author=nlemoine)
-- [Intervention/image](https://github.com/Intervention/image) — ⭐ 14387 · [12 commits](https://github.com/Intervention/image/commits?author=nlemoine)
-- [deployphp/deployer](https://github.com/deployphp/deployer) — ⭐ 11126 · [1 commit](https://github.com/deployphp/deployer/commits?author=nlemoine)
+- [rjsf-team/react-jsonschema-form](https://github.com/rjsf-team/react-jsonschema-form) — ⭐ 15951 · [3 commits](https://github.com/rjsf-team/react-jsonschema-form/commits?author=nlemoine)
+- [Intervention/image](https://github.com/Intervention/image) — ⭐ 14386 · [12 commits](https://github.com/Intervention/image/commits?author=nlemoine)
+- [deployphp/deployer](https://github.com/deployphp/deployer) — ⭐ 11127 · [1 commit](https://github.com/deployphp/deployer/commits?author=nlemoine)
 - [twigphp/Twig](https://github.com/twigphp/Twig) — ⭐ 8382 · [1 commit](https://github.com/twigphp/Twig/commits?author=nlemoine)
-- [symfony/http-kernel](https://github.com/symfony/http-kernel) — ⭐ 8105 · [1 commit](https://github.com/symfony/http-kernel/commits?author=nlemoine)
+- [symfony/http-kernel](https://github.com/symfony/http-kernel) — ⭐ 8104 · [1 commit](https://github.com/symfony/http-kernel/commits?author=nlemoine)
 - [php-imagine/Imagine](https://github.com/php-imagine/Imagine) — ⭐ 4470 · [4 commits](https://github.com/php-imagine/Imagine/commits?author=nlemoine)
 - [EasyCorp/EasyAdminBundle](https://github.com/EasyCorp/EasyAdminBundle) — ⭐ 4307 · [3 commits](https://github.com/EasyCorp/EasyAdminBundle/commits?author=nlemoine)
 - [thephpleague/glide](https://github.com/thephpleague/glide) — ⭐ 2628 · [2 commits](https://github.com/thephpleague/glide/commits?author=nlemoine)
-- [symfony/symfony-docs](https://github.com/symfony/symfony-docs) — ⭐ 2321 · [1 commit](https://github.com/symfony/symfony-docs/commits?author=nlemoine)
-- [Yoast/wordpress-seo](https://github.com/Yoast/wordpress-seo) — ⭐ 2022 · [4 commits](https://github.com/Yoast/wordpress-seo/commits?author=nlemoine)
+- [symfony/symfony-docs](https://github.com/symfony/symfony-docs) — ⭐ 2320 · [1 commit](https://github.com/symfony/symfony-docs/commits?author=nlemoine)
+- [Yoast/wordpress-seo](https://github.com/Yoast/wordpress-seo) — ⭐ 2023 · [4 commits](https://github.com/Yoast/wordpress-seo/commits?author=nlemoine)
 - [gordalina/cachetool](https://github.com/gordalina/cachetool) — ⭐ 1829 · [4 commits](https://github.com/gordalina/cachetool/commits?author=nlemoine)
 - [johnbillion/query-monitor](https://github.com/johnbillion/query-monitor) — ⭐ 1782 · [1 commit](https://github.com/johnbillion/query-monitor/commits?author=nlemoine)
 - [Munter/subfont](https://github.com/Munter/subfont) — ⭐ 1638 · [1 commit](https://github.com/Munter/subfont/commits?author=nlemoine)
 - [spatie/image](https://github.com/spatie/image) — ⭐ 1366 · [2 commits](https://github.com/spatie/image/commits?author=nlemoine)
-- [janreges/siteone-crawler](https://github.com/janreges/siteone-crawler) — ⭐ 1036 · [1 commit](https://github.com/janreges/siteone-crawler/commits?author=nlemoine)
+- [janreges/siteone-crawler](https://github.com/janreges/siteone-crawler) — ⭐ 1037 · [1 commit](https://github.com/janreges/siteone-crawler/commits?author=nlemoine)
 - [johnbillion/extended-cpts](https://github.com/johnbillion/extended-cpts) — ⭐ 1022 · [2 commits](https://github.com/johnbillion/extended-cpts/commits?author=nlemoine)
-- [roots/acorn](https://github.com/roots/acorn) — ⭐ 1010 · [1 commit](https://github.com/roots/acorn/commits?author=nlemoine)
+- [roots/acorn](https://github.com/roots/acorn) — ⭐ 1009 · [1 commit](https://github.com/roots/acorn/commits?author=nlemoine)
 - [MyIntervals/emogrifier](https://github.com/MyIntervals/emogrifier) — ⭐ 946 · [1 commit](https://github.com/MyIntervals/emogrifier/commits?author=nlemoine)
 
-<sub>Auto-generated with <a href="https://github.com/nlemoine/packages/tree/main/packages/octofolio">octofolio</a> · last updated 2026-12-05</sub>
+<sub>Auto-generated with <a href="https://github.com/nlemoine/packages/tree/main/packages/octofolio">octofolio</a> · last updated 2026-12-06</sub>
