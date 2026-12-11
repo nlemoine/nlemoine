@@ -21,7 +21,7 @@
         "@types/node": "^26.6.12",
         "github-markdown-css": "^5.9.0",
         "markdown-it": "^15.0.3",
-        "typescript": "^5.9.3",
+        "typescript": "^7.0.2",
         "vite": "^8.4.2"
     }
 }
