@@ -173,6 +173,68 @@ const packagist = {
     },
 }
 
+export interface ExternalPullRequest {
+    title: string
+    url: string
+    createdAt: string
+    repoNameWithOwner: string
+    repoUrl: string
+}
+
+// Latest merged public PRs of a user, their own repos left out. octofolio's
+// pullRequests() can't filter by owner: it would have to page through all the PRs on
+// own repos first, at ~20s a page. The search API excludes them in a single request.
+// Usage in template: {% for pr in github.externalPullRequests({login: 'me', count: 15}) %}
+const createGithub = (token: string) => ({
+    async externalPullRequests({
+        login,
+        count = 15,
+        excludeRepos = [],
+    }: {
+        login: string
+        count?: number
+        excludeRepos?: string[]
+    }): Promise<ExternalPullRequest[]> {
+        const q = [
+            'is:pr is:merged is:public',
+            `author:${login}`,
+            `-user:${login}`,
+            ...excludeRepos.map((repo) => `-repo:${repo}`),
+        ].join(' ')
+        const params = new URLSearchParams({
+            q,
+            sort: 'created',
+            order: 'desc',
+            per_page: String(count),
+        })
+        const response = await fetch(`https://api.github.com/search/issues?${params}`, {
+            headers: { accept: 'application/vnd.github+json', authorization: `Bearer ${token}` },
+        })
+        // Fail the render rather than publish an empty section.
+        if (!response.ok) {
+            throw new Error(`GitHub search failed: ${response.status} ${await response.text()}`)
+        }
+        const { items } = (await response.json()) as {
+            items: {
+                title: string
+                html_url: string
+                created_at: string
+                repository_url: string
+            }[]
+        }
+        return items.map((item) => {
+            const repoNameWithOwner = item.repository_url.split('/').slice(-2).join('/')
+            return {
+                title: item.title,
+                url: item.html_url,
+                createdAt: item.created_at,
+                repoNameWithOwner,
+                repoUrl: `https://github.com/${repoNameWithOwner}`,
+            }
+        })
+    },
+})
+
 /* TODO: revisit — count merged PRs by repo primaryLanguage. Disabled for now.
 // Count merged PRs whose target repo's primaryLanguage matches `language`.
 // The PullRequest object only carries repoNameWithOwner, so language comes from a
@@ -228,5 +290,6 @@ export async function renderReadme({
     return Twig.twig({ data, rethrow: true }).renderAsync({
         me,
         packagist: withDiskCache(packagist, cacheOptions),
+        github: withDiskCache(createGithub(token), cacheOptions),
     })
 }
